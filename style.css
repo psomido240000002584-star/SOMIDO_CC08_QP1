@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    background-color: rgb(229, 166, 201);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 2px;
+    font-style: oblique;
+    font-size: 2cm;
+    display: block; background-color: pink; inset-block-start:
+}
+    
+    
+
+.Navi, aside, footer, section{
+    margin-top: 3px;
+    background-color:  rgb(250, 211, 167)
+}
+li .Navi :hover{
+    background-color: orange
+}
+article{
+    width: 70vw;
+    height: 50vh;
+    background-color: rgb(241, 120, 140);
+    margin-right: 3px;
+    margin-top: 2px;
+}
+.box1{
+    float: right;
+    width: 50vw;
+    margin-top: 1px;
+    margin-left: 3px;
+    margin-right: 3px;
+    height: 20vh;
+    background-color: rgb(241, 179, 98);
+
+}
+.box2{
+    width: 70vw;
+    height: 20vh;
+    background-color: bisque;
+    margin-top: 2px;
+    margin-right: 3px;
+}
+
+footer{
+    margin-top: 4px;
+    width: 100;
+    height: 17vh;
+    background-color: aquamarine;
+    
+}
